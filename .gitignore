@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Training outputs
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+logs/
